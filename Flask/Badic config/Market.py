@@ -6,4 +6,4 @@ def home_page():
 
 @app.route('/about/<user>')
 def about(user):
-    return f'<h1> About page my of my {user} luv</h1>'
+    return f'<h1> About page my of my {user} luv dear</h1>'
